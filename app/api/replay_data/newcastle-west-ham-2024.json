@@ -1,0 +1,408 @@
+{
+ "id": "newcastle-west-ham-2024",
+ "headline": "From 3-1 down to 4-3 in thirteen minutes",
+ "season": 2023,
+ "home_team": "Newcastle",
+ "away_team": "West Ham",
+ "kickoff": "2024-03-30T12:30:00+00:00",
+ "forecast": {
+  "home": 0.5497070237902264,
+  "draw": 0.22067093011427766,
+  "away": 0.22962204609549597,
+  "home_rate": 1.8907365704577725,
+  "away_rate": 1.1410286192746841,
+  "drivers": [
+   {
+    "name": "Chance quality (xG form)",
+    "value": 0.21705210837221817
+   },
+   {
+    "name": "Club Elo rating",
+    "value": 0.1651334838362749
+   },
+   {
+    "name": "Goals form",
+    "value": 0.14801760239133951
+   },
+   {
+    "name": "Points form",
+    "value": -0.03503645714722654
+   },
+   {
+    "name": "Rest and congestion",
+    "value": -0.02898660168873495
+   }
+  ],
+  "source": "Stacked meta-model, out-of-sample",
+  "notes": [],
+  "model_version": "v2.0-dc-lgbm-elo"
+ },
+ "closing_odds": {
+  "home": 1.85,
+  "draw": 4.19,
+  "away": 3.96,
+  "source": "Pinnacle closing odds"
+ },
+ "events": [
+  {
+   "clock": 6,
+   "label": "6'",
+   "kind": "goal",
+   "side": "home",
+   "player": "Alexander Isak",
+   "xg": 0.761,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 11,
+   "label": "11'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Alexander Isak",
+   "xg": 0.09,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 18,
+   "label": "18'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Michail Antonio",
+   "xg": 0.083,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 20,
+   "label": "20'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Joe Willock",
+   "xg": 0.108,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 20,
+   "label": "20'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Anthony Gordon",
+   "xg": 0.021,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 21,
+   "label": "21'",
+   "kind": "goal",
+   "side": "away",
+   "player": "Michail Antonio",
+   "xg": 0.268,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 24,
+   "label": "24'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Anthony Gordon",
+   "xg": 0.073,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 25,
+   "label": "25'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Mohammed Kudus",
+   "xg": 0.016,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 31,
+   "label": "31'",
+   "kind": "yellow",
+   "side": "home",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 36,
+   "label": "36'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Anthony Gordon",
+   "xg": 0.273,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 38,
+   "label": "38'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Anthony Gordon",
+   "xg": 0.043,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 38,
+   "label": "38'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Jarrod Bowen",
+   "xg": 0.073,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 43,
+   "label": "43'",
+   "kind": "yellow",
+   "side": "away",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 44,
+   "label": "44'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Joe Willock",
+   "xg": 0.075,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 45,
+   "label": "45+3'",
+   "kind": "goal",
+   "side": "away",
+   "player": "Jarrod Bowen",
+   "xg": 0.151,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 46,
+   "label": "46'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Sean Longstaff",
+   "xg": 0.073,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 49,
+   "label": "49'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Joe Willock",
+   "xg": 0.026,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 50,
+   "label": "50'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Anthony Gordon",
+   "xg": 0.077,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 50,
+   "label": "50'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Bruno Guimarães",
+   "xg": 0.034,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 51,
+   "label": "51'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Jacob Murphy",
+   "xg": 0.044,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 52,
+   "label": "52'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Lucas Paquetá",
+   "xg": 0.052,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 53,
+   "label": "53'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Jarrod Bowen",
+   "xg": 0.046,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 55,
+   "label": "55'",
+   "kind": "goal",
+   "side": "away",
+   "player": "Mohammed Kudus",
+   "xg": 0.084,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 61,
+   "label": "61'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Jacob Murphy",
+   "xg": 0.009,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 63,
+   "label": "63'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Alexander Isak",
+   "xg": 0.121,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 65,
+   "label": "65'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Sean Longstaff",
+   "xg": 0.35,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 72,
+   "label": "72'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Harvey Barnes",
+   "xg": 0.272,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 74,
+   "label": "74'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Harvey Barnes",
+   "xg": 0.045,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 74,
+   "label": "74'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Bruno Guimarães",
+   "xg": 0.139,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 77,
+   "label": "77'",
+   "kind": "goal",
+   "side": "home",
+   "player": "Alexander Isak",
+   "xg": 0.761,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 83,
+   "label": "83'",
+   "kind": "goal",
+   "side": "home",
+   "player": "Harvey Barnes",
+   "xg": 0.333,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 87,
+   "label": "87'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Bruno Guimarães",
+   "xg": 0.018,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 89,
+   "label": "89'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Anthony Gordon",
+   "xg": 0.058,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 90,
+   "label": "90'",
+   "kind": "goal",
+   "side": "home",
+   "player": "Harvey Barnes",
+   "xg": 0.016,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 95,
+   "label": "90+5'",
+   "kind": "red",
+   "side": "home",
+   "player": "Anthony Gordon",
+   "xg": null,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 97,
+   "label": "90+7'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Jarrod Bowen",
+   "xg": 0.222,
+   "on_target": false,
+   "time_estimated": false
+  }
+ ]
+}

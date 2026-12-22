@@ -1,0 +1,57 @@
+name: Matchday jobs
+
+# Times are UTC. GitHub may start scheduled runs late, so every job is safe to repeat and
+# the lock job looks 45 minutes ahead. It never locks a match that has kicked off. The odd
+# minutes avoid the start of the hour, when GitHub is busiest and delays are longest.
+on:
+  schedule:
+    - cron: "0 6 * * 2" # Tuesday: new results, refit, publish forecasts
+    - cron: "7,22,37,52 10-20 * * *" # lock matches that are about to start
+    - cron: "30 7 * * *" # grade finished matches
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Job to run now
+        type: choice
+        options: [refresh, lock, grade]
+        default: refresh
+
+permissions:
+  contents: read
+
+concurrency:
+  # One group per job. A slow weekly refit must not delay a lock.
+  group: matchday-${{ github.event.inputs.job || github.event.schedule }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: python -m pip install --quiet -e ".[app]"
+      - name: Choose the job
+        id: choose
+        env:
+          REQUESTED: ${{ github.event.inputs.job }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          case "$SCHEDULE" in
+            "0 6 * * 2") job=refresh ;;
+            "7,22,37,52 10-20 * * *") job=lock ;;
+            "30 7 * * *") job=grade ;;
+            *) job="$REQUESTED" ;;
+          esac
+          echo "job=$job" >> "$GITHUB_OUTPUT"
+      - name: Run
+        env:
+          JOB: ${{ steps.choose.outputs.job }}
+        run: python -m app.jobs "$JOB"

@@ -1,0 +1,398 @@
+{
+ "id": "everton-brentford-2022",
+ "headline": "Two red cards and a nine-man collapse",
+ "season": 2021,
+ "home_team": "Everton",
+ "away_team": "Brentford",
+ "kickoff": "2022-05-15T15:30:00+00:00",
+ "forecast": {
+  "home": 0.36329459660956537,
+  "draw": 0.2573595702609502,
+  "away": 0.37934583312948444,
+  "home_rate": 1.3550328937896539,
+  "away_rate": 1.390054703585799,
+  "drivers": [
+   {
+    "name": "Goals form",
+    "value": 0.34555950664307367
+   },
+   {
+    "name": "Chance quality (xG form)",
+    "value": -0.329960352601095
+   },
+   {
+    "name": "Club Elo rating",
+    "value": 0.10975238562144848
+   },
+   {
+    "name": "Rest and congestion",
+    "value": -0.07579502824873889
+   },
+   {
+    "name": "Points form",
+    "value": 0.04342403725270161
+   }
+  ],
+  "source": "Stacked meta-model, out-of-sample",
+  "notes": [],
+  "model_version": "v2.0-dc-lgbm-elo"
+ },
+ "closing_odds": {
+  "home": 1.93,
+  "draw": 3.64,
+  "away": 4.32,
+  "source": "Pinnacle closing odds"
+ },
+ "events": [
+  {
+   "clock": 2,
+   "label": "2'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Vitalii Mykolenko",
+   "xg": 0.024,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 4,
+   "label": "4'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Anthony Gordon",
+   "xg": 0.36,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 4,
+   "label": "4'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Richarlison",
+   "xg": 0.518,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 6,
+   "label": "6'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Richarlison",
+   "xg": 0.093,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 6,
+   "label": "6'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Ivan Toney",
+   "xg": 0.143,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 10,
+   "label": "10'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Richarlison",
+   "xg": 0.08,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 10,
+   "label": "10'",
+   "kind": "goal",
+   "side": "home",
+   "player": "Dominic Calvert-Lewin",
+   "xg": 0.69,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 18,
+   "label": "18'",
+   "kind": "red",
+   "side": "home",
+   "player": "Jarrad Branthwaite",
+   "xg": null,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 20,
+   "label": "20'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Christian Eriksen",
+   "xg": 0.073,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 30,
+   "label": "30'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Mathias Jensen",
+   "xg": 0.435,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 36,
+   "label": "36'",
+   "kind": "shot",
+   "side": "home",
+   "player": "André Gomes",
+   "xg": 0.014,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 37,
+   "label": "37'",
+   "kind": "own_goal",
+   "side": "away",
+   "player": "Seamus Coleman",
+   "xg": null,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 37,
+   "label": "37'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Yoane Wissa",
+   "xg": 0.041,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 41,
+   "label": "41'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Abdoulaye Doucouré",
+   "xg": 0.014,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 41,
+   "label": "41'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Rico Henry",
+   "xg": 0.069,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 43,
+   "label": "43'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Ivan Toney",
+   "xg": 0.328,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 44,
+   "label": "44'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Bryan Mbeumo",
+   "xg": 0.028,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 44,
+   "label": "44'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Mathias Jensen",
+   "xg": 0.064,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 45,
+   "label": "45+2'",
+   "kind": "goal",
+   "side": "home",
+   "player": "Richarlison",
+   "xg": 0.761,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 50,
+   "label": "50'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Yoane Wissa",
+   "xg": 0.017,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 54,
+   "label": "54'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Mathias Jensen",
+   "xg": 0.064,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 55,
+   "label": "55'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Yoane Wissa",
+   "xg": 0.025,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 62,
+   "label": "62'",
+   "kind": "goal",
+   "side": "away",
+   "player": "Yoane Wissa",
+   "xg": 0.012,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 64,
+   "label": "64'",
+   "kind": "goal",
+   "side": "away",
+   "player": "Rico Henry",
+   "xg": 0.226,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 65,
+   "label": "65'",
+   "kind": "yellow",
+   "side": "away",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 70,
+   "label": "70'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Rico Henry",
+   "xg": 0.077,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 72,
+   "label": "72'",
+   "kind": "yellow",
+   "side": "away",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 75,
+   "label": "75'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Bryan Mbeumo",
+   "xg": 0.081,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 78,
+   "label": "78'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Abdoulaye Doucouré",
+   "xg": 0.118,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 81,
+   "label": "81'",
+   "kind": "yellow",
+   "side": "away",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 83,
+   "label": "83'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Christian Eriksen",
+   "xg": 0.045,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 85,
+   "label": "85'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Ivan Toney",
+   "xg": 0.007,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 88,
+   "label": "88'",
+   "kind": "red",
+   "side": "home",
+   "player": "Salomon Rondon",
+   "xg": null,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 90,
+   "label": "90'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Christian Eriksen",
+   "xg": 0.084,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 94,
+   "label": "90+4'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Richarlison",
+   "xg": 0.024,
+   "on_target": true,
+   "time_estimated": false
+  }
+ ]
+}

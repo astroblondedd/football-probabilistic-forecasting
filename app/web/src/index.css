@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-score: "Barlow Condensed", "Arial Narrow", sans-serif;
+
+  --color-pitch: #0c100f;
+  --color-card: #141a18;
+  --color-raised: #1c2421;
+  --color-line: #28322e;
+  --color-ink: #ebf1ee;
+  --color-soft: #a3b2ac;
+
+  /* Sides keep their colour everywhere; the draw is the neutral midpoint. */
+  --color-home: #338ced;
+  --color-draw: #8fa098;
+  --color-away: #e76624;
+  --color-over: #46606f;
+  --color-under: #232d2a;
+  --color-red-card: #dc3c3d;
+  --color-yellow-card: #fbb315;
+}
+
+body {
+  background: var(--color-pitch);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-home);
+  outline-offset: 2px;
+}
+
+input[type="range"] {
+  accent-color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

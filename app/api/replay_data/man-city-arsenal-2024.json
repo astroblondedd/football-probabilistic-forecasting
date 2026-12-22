@@ -1,0 +1,508 @@
+{
+ "id": "man-city-arsenal-2024",
+ "headline": "Ten men hold out until the 98th minute",
+ "season": 2024,
+ "home_team": "Man City",
+ "away_team": "Arsenal",
+ "kickoff": "2024-09-22T15:30:00+00:00",
+ "forecast": {
+  "home": 0.5788329545428925,
+  "draw": 0.2211500714447755,
+  "away": 0.20001697401233204,
+  "home_rate": 1.8914135092681301,
+  "away_rate": 1.015071651920959,
+  "drivers": [
+   {
+    "name": "Club Elo rating",
+    "value": 0.5211977727658249
+   },
+   {
+    "name": "Chance quality (xG form)",
+    "value": 0.30861571297328294
+   },
+   {
+    "name": "Points form",
+    "value": 0.149900437158162
+   },
+   {
+    "name": "Goals form",
+    "value": -0.05038201401176346
+   },
+   {
+    "name": "Rest and congestion",
+    "value": -0.04873800663349383
+   }
+  ],
+  "source": "Stacked meta-model, out-of-sample",
+  "notes": [],
+  "model_version": "v2.0-dc-lgbm-elo"
+ },
+ "closing_odds": {
+  "home": 1.81,
+  "draw": 3.66,
+  "away": 4.91,
+  "source": "Pinnacle closing odds"
+ },
+ "events": [
+  {
+   "clock": 7,
+   "label": "7'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Ilkay Gündogan",
+   "xg": 0.319,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 9,
+   "label": "9'",
+   "kind": "goal",
+   "side": "home",
+   "player": "Erling Haaland",
+   "xg": 0.329,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 15,
+   "label": "15'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Ilkay Gündogan",
+   "xg": 0.056,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 22,
+   "label": "22'",
+   "kind": "goal",
+   "side": "away",
+   "player": "Riccardo Calafiori",
+   "xg": 0.018,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 30,
+   "label": "30'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Kyle Walker",
+   "xg": 0.016,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 30,
+   "label": "30'",
+   "kind": "yellow",
+   "side": "away",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 35,
+   "label": "35'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Jéremy Doku",
+   "xg": 0.025,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 37,
+   "label": "37'",
+   "kind": "yellow",
+   "side": "away",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 38,
+   "label": "38'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Gabriel",
+   "xg": 0.481,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 42,
+   "label": "42'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Leandro Trossard",
+   "xg": 0.096,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 43,
+   "label": "43'",
+   "kind": "yellow",
+   "side": "home",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 45,
+   "label": "45+1'",
+   "kind": "goal",
+   "side": "away",
+   "player": "Gabriel",
+   "xg": 0.597,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 45,
+   "label": "45+8'",
+   "kind": "red",
+   "side": "away",
+   "player": "Leandro Trossard",
+   "xg": null,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 48,
+   "label": "48'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Erling Haaland",
+   "xg": 0.051,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 49,
+   "label": "49'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Mateo Kovacic",
+   "xg": 0.035,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 50,
+   "label": "50'",
+   "kind": "yellow",
+   "side": "home",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 53,
+   "label": "53'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Rúben Dias",
+   "xg": 0.028,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 55,
+   "label": "55'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Sávio",
+   "xg": 0.026,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 57,
+   "label": "57'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Manuel Akanji",
+   "xg": 0.023,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 57,
+   "label": "57'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Kyle Walker",
+   "xg": 0.019,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 59,
+   "label": "59'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Erling Haaland",
+   "xg": 0.271,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 59,
+   "label": "59'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Bernardo Silva",
+   "xg": 0.395,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 61,
+   "label": "61'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Kyle Walker",
+   "xg": 0.03,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 62,
+   "label": "62'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Josko Gvardiol",
+   "xg": 0.048,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 68,
+   "label": "68'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Jéremy Doku",
+   "xg": 0.026,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 69,
+   "label": "69'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Manuel Akanji",
+   "xg": 0.018,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 69,
+   "label": "69'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Sávio",
+   "xg": 0.016,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 69,
+   "label": "69'",
+   "kind": "yellow",
+   "side": "home",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 72,
+   "label": "72'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Rúben Dias",
+   "xg": 0.022,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 74,
+   "label": "74'",
+   "kind": "yellow",
+   "side": "away",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 75,
+   "label": "75'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Mateo Kovacic",
+   "xg": 0.027,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 76,
+   "label": "76'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Kyle Walker",
+   "xg": 0.018,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 76,
+   "label": "76'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Rúben Dias",
+   "xg": 0.018,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 77,
+   "label": "77'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Erling Haaland",
+   "xg": 0.066,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 78,
+   "label": "78'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Phil Foden",
+   "xg": 0.062,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 79,
+   "label": "79'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Mateo Kovacic",
+   "xg": 0.03,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 85,
+   "label": "85'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Rúben Dias",
+   "xg": 0.032,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 87,
+   "label": "87'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Josko Gvardiol",
+   "xg": 0.041,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 87,
+   "label": "87'",
+   "kind": "yellow",
+   "side": "away",
+   "player": null,
+   "xg": null,
+   "on_target": false,
+   "time_estimated": true
+  },
+  {
+   "clock": 89,
+   "label": "89'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Rúben Dias",
+   "xg": 0.053,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 89,
+   "label": "89'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Erling Haaland",
+   "xg": 0.08,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 93,
+   "label": "90+3'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Erling Haaland",
+   "xg": 0.032,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 96,
+   "label": "90+6'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Phil Foden",
+   "xg": 0.033,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 97,
+   "label": "90+7'",
+   "kind": "shot",
+   "side": "away",
+   "player": "Kai Havertz",
+   "xg": 0.091,
+   "on_target": true,
+   "time_estimated": false
+  },
+  {
+   "clock": 98,
+   "label": "90+8'",
+   "kind": "shot",
+   "side": "home",
+   "player": "Mateo Kovacic",
+   "xg": 0.051,
+   "on_target": false,
+   "time_estimated": false
+  },
+  {
+   "clock": 98,
+   "label": "90+8'",
+   "kind": "goal",
+   "side": "home",
+   "player": "John Stones",
+   "xg": 0.569,
+   "on_target": true,
+   "time_estimated": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+data/raw/*
+data/processed/*
+# Compact model inputs. GitHub Actions and the Docker image need them.
+!data/processed/matches.parquet
+!data/processed/predictions.parquet
+!data/processed/elo_snapshots.parquet
+!data/processed/current_season.parquet
+data/live/
+node_modules/
+app/web/dist/

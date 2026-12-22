@@ -1,0 +1,5 @@
+Model,Log-Loss,RPS,Brier
+Naive Baseline,1.0691,0.2324,0.6469
+Dixon-Coles,0.9774,0.2005,0.5812
+Stacked Meta-Model,0.9785,0.2006,0.5824
+De-vigged Closing Odds,0.9558,0.1937,0.5673
