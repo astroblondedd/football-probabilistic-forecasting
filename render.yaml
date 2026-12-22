@@ -4,6 +4,7 @@ services:
     name: epl-match-centre-api
     runtime: docker
     plan: free
+    region: frankfurt # same region as the Neon database; cannot be changed later
     healthCheckPath: /health
     envVars:
       - key: TRAIN_IN_WEB # forecasts come from GitHub Actions; training needs more memory
