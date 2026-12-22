@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import re
+import subprocess
+import sys
 
 import pandas as pd
 import pytest
@@ -44,3 +46,11 @@ def test_each_kickoff_gets_three_chances_to_be_locked(kickoff):
     eligible = [run for run in lock_runs(start.normalize()) if start - LOCK_WINDOW <= run < start]
     assert len(eligible) >= 3
     assert start - eligible[0] >= pd.Timedelta(minutes=30)
+
+
+def test_web_app_starts_without_the_training_libraries():
+    """The Vercel package leaves them out, so importing one would break the live site."""
+    heavy = ("lightgbm", "sklearn", "matplotlib", "pyreadr")
+    code = f"import sys; sys.modules.update(dict.fromkeys({heavy!r})); import app.api.main"
+    result = subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr

@@ -128,26 +128,34 @@ runs late. If none has run by 15 minutes before kickoff, start *Matchday jobs* b
 
 ## Deploy for $0
 
-Neon holds the database, Render runs the API, Vercel serves the site and GitHub Actions
-does the scheduled work. `.env.example` lists every setting.
+Neon holds the database, Vercel serves the site and the API from one project, and GitHub
+Actions does the scheduled work. `.env.example` lists every setting.
 
 1. **GitHub.** Push this folder to a new repository. The compact model inputs in
-   `data/processed/` are included on purpose: the jobs and the Docker image need them.
-2. **Neon.** Create a free project and copy its connection string. In GitHub, open
+   `data/processed/` are included on purpose: the scheduled jobs need them.
+2. **Neon.** Create a free project and copy its pooled connection string. In GitHub, open
    Settings > Secrets and variables > Actions and save it as `DATABASE_URL`. Then run the
    *Matchday jobs* workflow once with `refresh`.
-3. **Render.** New > Blueprint, pick the repository, and enter `DATABASE_URL`. Leave
-   `CORS_ORIGINS` as a dummy value for now. The API keys are optional. Check that
-   `https://<your-api>.onrender.com/health/ready` answers `ok`.
-4. **Vercel.** Import the repository with **Root Directory** `app/web`, set `VITE_API_URL`
-   to the Render address and deploy.
-5. **Connect them.** On Render, set `CORS_ORIGINS` to the Vercel address without a trailing
-   slash. Open the site: Replay plays, Live lists the coming fixtures, and Track Record loads.
+3. **Vercel.** Build the package, which leaves out the training libraries, and drop the
+   `build/vercel` folder on vercel.com/new:
+
+   ```powershell
+   .venv\Scripts\python -m deploy.build_vercel
+   ```
+
+4. **Connect them.** In the Vercel project, open Settings > Environment Variables, add
+   `DATABASE_URL`, and redeploy. `/health` should then answer `"database": "postgresql"`.
+
+To publish a new version, build again and drop the folder on the project in the Vercel
+dashboard. Pushing to GitHub updates the scheduled jobs but not the site.
 
 Good to know:
 
-- The free Render server sleeps when idle, so the first visit can take about a minute.
-  Locking and grading do not depend on it.
+- After a quiet period the first visit takes a few seconds longer. Locking and grading do
+  not depend on the site.
+- On Vercel, live scores are fetched only while someone has the site open. For constant
+  polling, run the API as a server instead: `Dockerfile` and `render.yaml` are ready for
+  Render, which asks for a payment card even on its free plan.
 - The lock schedule uses 44 short runs a day. That is free for public repositories;
   on a private one it can exhaust the monthly Actions minutes.
 - GitHub pauses schedules in public repositories after 60 days without activity.
